@@ -1,14 +1,14 @@
 ---
 app: campaigns
 title: Campaigns, Templates & Segments
-version: '0.1.0'
-summary: Draft omnichannel campaigns, run pre-flight validation, build dynamic or static customer segments, and submit WhatsApp templates for Meta review — Powered by FavCRM.
+version: '0.1.1'
+summary: Draft omnichannel campaigns, run pre-flight validation, build customer segments, and manage WhatsApp templates — Powered by FavCRM.
 needs:
   connections: []
   requires:
     contracts: {app-screens: [1], screen-records: [1], screen-startup: [1]}
 listing:
-  tagline: Draft campaigns, build customer segments, and manage WhatsApp templates — Powered by FavCRM
+  tagline: Draft campaigns, build segments, and manage WhatsApp templates — FavCRM
   category: marketing
   tags: [campaigns, templates, segments, whatsapp, favcrm]
   icon: assets/campaigns.svg
@@ -22,15 +22,18 @@ listing:
     - Submit WhatsApp text templates for Meta approval and inspect APPROVED vs PENDING status
   screenshots:
     - file: assets/screenshot-campaigns.svg
-      caption: Campaigns console with channel filters, DRAFT editor, and validate_campaign pre-flight
+      caption: Campaigns console with DRAFT editor and pre-flight checks
     - file: assets/screenshot-segments.svg
-      caption: Customer segments builder with live dynamic rule count preview and member roster
+      caption: Dynamic and static segments builder with live count preview
   changes:
+    - version: '0.1.1'
+      notes:
+        - Trimmed manifest summary, tagline, captions, and changelog notes for Admin Catalogue
     - version: '0.1.0'
       notes:
         - Initial Powered by FavCRM release with Campaigns, Segments, and Templates views
         - Enforced DRAFT-only campaign creation/updates alongside live validate_campaign pre-flight checks
-        - Added DYNAMIC criteria rule builder with live preview_segment_count, STATIC member assignment, and WhatsApp template submission
+        - Added DYNAMIC rule builder with live preview_segment_count, STATIC members, and WhatsApp templates
   setup: []
   data:
     stores:
