@@ -1,0 +1,54 @@
+{
+  "contract": "app-chat/v1",
+  "app": "campaigns",
+  "contexts": [
+    {
+      "id": "campaigns",
+      "label": "Campaigns",
+      "prompts": [
+        "Summarize recent campaign delivery performance and identify any drafts that need pre-flight validation",
+        "Draft a new email or WhatsApp campaign in DRAFT status targeting a high-value segment with prior-campaign exclusions"
+      ],
+      "record": {
+        "label": "Campaign",
+        "prompts": [
+          "Run validate_campaign on this draft, inspect its recipient eligibility and preview, and highlight any blockers before FavCRM Portal send",
+          "Suggest refined messaging copy or audience exclusions for this campaign while keeping status in DRAFT"
+        ]
+      }
+    },
+    {
+      "id": "segments",
+      "label": "Segments",
+      "prompts": [
+        "Propose dynamic segmentation rules for VIP retention or 60-day win-back and preview matching customer counts",
+        "Audit existing DYNAMIC and STATIC segments and summarize which audiences are ready for campaign targeting"
+      ],
+      "record": {
+        "label": "Segment",
+        "prompts": [
+          "Inspect this segment's criteria rules and sample members, and suggest refinements to tighten targeting",
+          "Recommend a tailored campaign channel and message angle for members in this segment"
+        ]
+      }
+    },
+    {
+      "id": "templates",
+      "label": "Templates",
+      "prompts": [
+        "List WhatsApp templates grouped by Meta approval status and highlight APPROVED templates ready for campaigns",
+        "Draft a compliant Meta WhatsApp template (category, header, {{1}} body variables, sample values) for review"
+      ],
+      "record": {
+        "label": "Template",
+        "prompts": [
+          "Review this WhatsApp template's placeholders and category alignment before referencing it in a campaign",
+          "Prepare a DRAFT WhatsApp campaign config using this approved template and sample parameters"
+        ]
+      }
+    }
+  ],
+  "presentation": {
+    "showContext": true
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "contract": "app-screens/v2",
+  "app": "campaigns",
+  "entry": "client.js",
+  "startup": [
+    "runtime.js",
+    "client.js"
+  ],
+  "assets": [
+    {
+      "name": "runtime.js",
+      "media_type": "text/javascript",
+      "size": 191027,
+      "sha256": "sha256:995d3d6895c6128d45c72f47236088fcf1ee3d8e0876cf9f6a10f0a46cc78fc5"
+    },
+    {
+      "name": "client.js",
+      "media_type": "text/javascript",
+      "size": 141092,
+      "sha256": "sha256:5472ff1236cf06f765f61438ab31ed8405ea7322bd042e96a0409bfe10e7090b"
+    },
+    {
+      "name": "campaigns.css",
+      "media_type": "text/css",
+      "size": 28766,
+      "sha256": "sha256:67f165096cb1ce3e3b42ffcd3fd84116e76ffd235ab6b496c1a6a3b693e584c9"
+    }
+  ],
+  "provenance": {
+    "source_digest": "sha256:ec3bfa51326e3224bbd5eb321d87d437dad10788c5b1947e3b9b02e7c5a60a2f",
+    "sdk_digest": "sha256:fd65c974511e63b3996e9fa7e438fb4e39df5f508d11636116ef150fcc123e35",
+    "toolchain_digest": "sha256:e21cfc8222db408abe6ba5a482520639d9cf4b96481c19aff4b4246af8a65e42"
+  },
+  "host_contract": "screen-records.v1",
+  "may": [
+    "records.call"
+  ],
+  "tools": {},
+  "operations": [
+    "mcp.connections.list",
+    "mcp.connect",
+    "mcp.call",
+    "mcp.write",
+    "screen.route.patch"
+  ],
+  "navigation": {
+    "section_query": "campaigns",
+    "default_section": "campaigns",
+    "sections": [
+      {
+        "id": "campaigns",
+        "label": "Campaigns",
+        "i18n": {
+          "zh-TW": {
+            "label": "行銷活動"
+          }
+        }
+      },
+      {
+        "id": "segments",
+        "label": "Segments",
+        "i18n": {
+          "zh-TW": {
+            "label": "客群分眾"
+          }
+        }
+      },
+      {
+        "id": "templates",
+        "label": "Templates",
+        "i18n": {
+          "zh-TW": {
+            "label": "訊息範本"
+          }
+        }
+      }
+    ]
+  },
+  "views": [
+    {
+      "id": "campaigns",
+      "label": {
+        "en": "Campaigns overview",
+        "zh-TW": "行銷活動總覽"
+      },
+      "section": "campaigns",
+      "params": {
+        "id": {
+          "type": "string"
+        }
+      }
+    },
+    {
+      "id": "campaign",
+      "label": {
+        "en": "Campaign by id",
+        "zh-TW": "指定活動"
+      },
+      "section": "campaigns",
+      "params": {
+        "id": {
+          "type": "string",
+          "required": true
+        }
+      }
+    },
+    {
+      "id": "segments",
+      "label": {
+        "en": "Segments directory",
+        "zh-TW": "客群分眾列表"
+      },
+      "section": "segments",
+      "params": {
+        "id": {
+          "type": "string"
+        }
+      }
+    },
+    {
+      "id": "segment",
+      "label": {
+        "en": "Segment by id",
+        "zh-TW": "指定分眾"
+      },
+      "section": "segments",
+      "params": {
+        "id": {
+          "type": "string",
+          "required": true
+        }
+      }
+    },
+    {
+      "id": "templates",
+      "label": {
+        "en": "WhatsApp templates",
+        "zh-TW": "WhatsApp 範本"
+      },
+      "section": "templates",
+      "params": {
+        "id": {
+          "type": "string"
+        }
+      }
+    },
+    {
+      "id": "template",
+      "label": {
+        "en": "Template by id",
+        "zh-TW": "指定範本"
+      },
+      "section": "templates",
+      "params": {
+        "id": {
+          "type": "string",
+          "required": true
+        }
+      }
+    }
+  ]
+}
